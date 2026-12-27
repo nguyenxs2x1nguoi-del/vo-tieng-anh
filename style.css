@@ -1,0 +1,57 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1230);--ink:light-dark(#24164f,#efeaff);--soft:light-dark(#5d5183,#b9aee0);--violet:light-dark(#4a22a8,#38197f);--pen:light-dark(#4a22a8,#c9b6ff);--grid:light-dark(#e3dbf7,#33265a);--rule:light-dark(#b8a4e8,#5b4694);--red:light-dark(#d01f3c,#ff7d8f);--ok:light-dark(#0b6b4f,#6fdcb4);--tint:light-dark(#f1ecfd,#271b47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--violet);color:#fff}
+.in{max-width:1000px;margin:auto;padding-inline:max(4vw,16px)}
+header .in{padding-block:22px 0}
+h1{font-size:34px;line-height:1.1;font-weight:800;margin:0 0 4px}
+h2{font-size:26px;line-height:1.2;font-weight:800;margin:0 0 10px}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+header p{margin:0;color:#e4dbff}
+nav{display:flex;gap:4px;margin-top:18px;flex-wrap:wrap}
+button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:8px;border:2px solid var(--pen);background:transparent;color:var(--pen);cursor:pointer}
+button.go{background:var(--violet);border-color:var(--violet);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+nav button{border:0;color:#fff;border-radius:10px 10px 0 0}
+nav [aria-current=true]{background:var(--bg);color:var(--ink)}
+main{padding-block:24px 64px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.days button,.steps button{padding:6px 12px;border-color:transparent;background:var(--tint)}
+.days [aria-current=true],.steps [aria-current=true]{background:var(--violet);color:#fff}
+.done::after{content:" ✓"}
+.steps{margin:10px 0 20px}
+.page{--g:22px;background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:100% 88px,22px 22px,22px 22px;border:1px solid var(--rule);border-left:4px double var(--red);min-height:264px;padding:22px clamp(16px,5vw,56px);display:flex;flex-direction:column;justify-content:center;gap:12px;margin-bottom:16px}
+.big{font:300 clamp(25px,5.6vw,46px)/1.75 "Playwrite VN","Patrick Hand",cursive;color:var(--pen);overflow-wrap:anywhere}
+.page .vi{font-weight:600;font-size:18px;background:var(--bg);align-self:start;padding:0 6px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px;list-style:none;padding:0;margin:0 0 20px}
+.words button{width:100%;text-align:left;border-color:var(--grid);color:var(--ink)}
+.words [aria-current=true]{border-color:var(--pen);background:var(--tint)}
+.words small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;margin:0 0 16px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--soft);font-size:14px}
+.line{padding:12px 0;border-bottom:1px solid var(--grid)}
+.line b{color:var(--pen);font-size:19px;font-weight:600}.line .t{color:var(--soft)}
+.now{background:var(--tint)}
+.hide b{filter:blur(8px)}
+.ex{padding:16px 0;border-bottom:1px solid var(--grid)}
+.ex p{font-weight:600;margin-bottom:8px}
+input,textarea{font:inherit;width:100%;max-width:560px;min-height:44px;padding:9px 12px;border:2px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:130px;max-width:none}
+.opt[aria-pressed=true]{background:var(--violet);color:#fff}
+.good{color:var(--ok);font-weight:600}.bad{color:var(--red);font-weight:600}
+.note{color:var(--soft);font-size:15px}
+.out{white-space:pre-wrap;border-left:4px double var(--red);padding:4px 16px;margin:16px 0}.out:empty,.msg:empty{display:none}
+.msg{margin:10px 0;color:var(--red);font-weight:600}
+.clock{font-size:64px;font-weight:800;line-height:1.1;color:var(--pen);font-variant-numeric:tabular-nums}
+ol.weeks{list-style:none;padding:0;margin:0}
+.weeks button{display:grid;grid-template-columns:44px 1fr 1.3fr auto;gap:12px;align-items:center;width:100%;text-align:left;color:var(--ink);font-weight:400;border:0;border-bottom:1px solid var(--grid);border-radius:0;padding:12px 8px}
+.weeks button:hover{background:var(--tint)}
+.weeks [aria-current=true]{background:var(--violet);color:#fff;border-radius:8px}.weeks [aria-current=true]:hover{background:var(--violet)}
+.weeks .n{font-weight:800;font-size:20px}
+audio{width:100%;max-width:420px;margin-top:12px}
+.foot{margin-top:24px;justify-content:space-between}
+@media(max-width:600px){.weeks button{grid-template-columns:32px 1fr auto}.weeks button span:nth-child(3){grid-column:2/4;grid-row:2}h1{font-size:30px}}
