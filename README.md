@@ -5,6 +5,7 @@ Khóa tiếng Anh 36 tuần cho người Việt, từ con số 0 đến trung c�
 - 216 ngày học, 1.080 câu mẫu, ngữ pháp từ `am / is / are` đến câu điều kiện, bị động, tường thuật và đảo ngữ
 - Nghe mẫu, nói thử với nhận giọng nói, ghi âm và nghe lại
 - Bài tập chấm ngay, kiểm tra mỗi cuối tuần
+- Luyện tập 12 chủ đề, mỗi chủ đề 6 dạng bài: từ vựng, nghe chép, xếp câu, sửa lỗi, đọc hiểu, nói (nội dung ở `data/practice.js`)
 - Thẻ ôn từ giãn cách sau 1, 3, 7, 14, 30 ngày
 - Tiến độ lưu trên trình duyệt, có thể tải tệp sao lưu
 
