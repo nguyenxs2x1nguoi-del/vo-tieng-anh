@@ -1,8 +1,8 @@
 # Vở tiếng Anh
 
-Khóa tiếng Anh 12 tuần cho người Việt mới bắt đầu, chạy ngay trong trình duyệt.
+Khóa tiếng Anh 24 tuần cho người Việt, từ con số 0 đến trung cấp, chạy ngay trong trình duyệt.
 
-- 72 ngày học, 360 câu mẫu, ngữ pháp từ `am / is / are` đến hiện tại hoàn thành
+- 144 ngày học, 720 câu mẫu, ngữ pháp từ `am / is / are` đến câu điều kiện, bị động và tường thuật
 - Nghe mẫu, nói thử với nhận giọng nói, ghi âm và nghe lại
 - Bài tập chấm ngay, kiểm tra mỗi cuối tuần
 - Thẻ ôn từ giãn cách sau 1, 3, 7, 14, 30 ngày
